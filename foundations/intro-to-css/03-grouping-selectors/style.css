@@ -1,1 +1,16 @@
 /* Add CSS Styling */
+.bw,
+.by {
+    font-size: 28px;
+    font-family: Helvetica, "Time New Roman", sans-serif
+}
+
+.bw {
+    background-color: black;
+    color: white
+}
+
+.by {
+    background-color: yellow;
+    color: black
+}
