@@ -1,5 +1,9 @@
 @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
 
+/* * {
+  outline: 2px solid red;
+} */
+
 html, body {
   height: 100%;
 }
@@ -20,6 +24,24 @@ body {
   width: 480px;
   border-radius: 10px;
   box-shadow: 2px 4px 16px rgba(0,0,0,.2);
+  display: flex;
+  gap: 12px;
+  padding: 12px;
+}
+
+.header {
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.top {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.text {
+  margin-bottom: 12px;
 }
 
 .icon {
